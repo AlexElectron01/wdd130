@@ -170,8 +170,9 @@ figure img {
   position: static;
   width: auto;
   padding: 16px;
-  background-color: var(--primary-color);
-  color: var(--accent2-color);
+  background-color: var(--accent2-color);
+  color: #ffffff;
+  text-align: center;
 }
 
 /* Map and contact form */
